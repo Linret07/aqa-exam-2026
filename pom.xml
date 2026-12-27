@@ -79,9 +79,7 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
                 <configuration>
-                    <includes>
-                        <include>**/*Test.java</include>
-                    </includes>
+                    <forkCount>0</forkCount>
                 </configuration>
             </plugin>
             <plugin>
